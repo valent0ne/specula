@@ -7,7 +7,7 @@ name = "specula"
 version = "0.1.0"
 description = "Zero-exposure local security assessment CLI for Bitwarden vault exports"
 readme = "README.md"
-license = "MIT"
+license = "AGPL-3.0-or-later"
 requires-python = ">=3.11"
 keywords = ["bitwarden", "security", "audit", "hibp", "k-anonymity", "passwords", "cli"]
 dependencies = [
