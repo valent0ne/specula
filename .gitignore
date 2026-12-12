@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+MANIFEST
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+
+# Editors & OS
+.idea/
+.vscode/
+.DS_Store
+
+# Vault exports, archives & generated audit reports (NEVER commit!)
+*.json
+*.csv
+*.7z
+*.zip
+*.tar
+*.gz
+*.enc
+*bitwarden*
+*export*
+*report*.md
+*audit*.md
+reports/
+
+# Tooling & isolated worktrees
+.superpowers/
+.worktrees/

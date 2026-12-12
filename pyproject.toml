@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "specula"
+version = "0.1.0"
+description = "Zero-exposure local security assessment CLI for Bitwarden vault exports"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+keywords = ["bitwarden", "security", "audit", "hibp", "k-anonymity", "passwords", "cli"]
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+    "pydantic>=2.6.0",
+    "zxcvbn>=4.4.28",
+    "cryptography>=42.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+specula = "specula.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/valent0ne/specula"
+Repository = "https://github.com/valent0ne/specula"
+Issues = "https://github.com/valent0ne/specula/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/specula"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]
