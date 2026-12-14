@@ -1,5 +1,7 @@
 # specula
 
+[![Version](https://img.shields.io/github/v/tag/valent0ne/specula?label=version&sort=semver&style=flat)](https://github.com/valent0ne/specula/tags) ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white) [![License](https://img.shields.io/github/license/valent0ne/specula?style=flat)](LICENSE) ![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey?style=flat) [![Sponsor](https://img.shields.io/badge/Sponsor-valent0ne-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/valent0ne)
+
 Zero-exposure local security assessment CLI for **Bitwarden** vault exports.
 
 ## Why *Specula*?
@@ -55,7 +57,8 @@ uv run specula doctor
 uv run specula audit /path/to/bitwarden_export.json
 ```
 
-*(For password-protected encrypted exports, Specula prompts securely via `getpass` so your export password never enters shell history.)*
+> [!TIP]
+> For password-protected encrypted exports, Specula prompts securely via `getpass` so your export password never enters shell history.
 
 ### Breached Accounts Only, Ordered by Priority (Markdown Report)
 
@@ -99,12 +102,23 @@ uv run specula audit /path/to/bitwarden_export.json --config specula.toml -o rep
 3. Run `specula audit` on the exported file.
 4. Delete any temporary unencrypted export file immediately afterward.
 
+> [!WARNING]
+> Prefer **`.json (Encrypted)` — Password protected** so your vault never touches disk in plaintext. If you use a temporary unencrypted `.json` export, delete it permanently right after running `specula audit`.
+
 ## Development & Testing
 
 ```bash
 uv run pytest
 uv run ruff check src tests
 ```
+
+## Support
+
+`specula` is free, open source, and built in my spare time. If it helps you audit and harden your Bitwarden vault safely, a small donation helps support ongoing development:
+
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Support-EA4AAA?logo=githubsponsors&logoColor=white&style=for-the-badge)](https://github.com/sponsors/valent0ne) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white&style=for-the-badge)](https://ko-fi.com/valent0ne) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black&style=for-the-badge)](https://www.buymeacoffee.com/valent0ne)
+
+You can also help without donating: star the repo, report issues, or share `specula` with other Bitwarden users.
 
 ## License
 
