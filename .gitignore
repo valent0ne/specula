@@ -50,3 +50,6 @@ reports/
 # Tooling & isolated worktrees
 .superpowers/
 .worktrees/
+
+# Local CodeGraph index (do not commit — per-developer binary SQLite DB)
+.codegraph/
