@@ -50,3 +50,5 @@ reports/
 # Tooling & isolated worktrees
 .superpowers/
 .worktrees/
+docs/specs/
+docs/plans/
