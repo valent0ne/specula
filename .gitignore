@@ -52,3 +52,6 @@ reports/
 .worktrees/
 docs/specs/
 docs/plans/
+
+# Local CodeGraph index (do not commit — per-developer binary SQLite DB)
+.codegraph/
