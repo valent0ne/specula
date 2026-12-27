@@ -1,4 +1,4 @@
-# specula
+# 🔭 specula
 
 [![Version](https://img.shields.io/github/v/tag/valent0ne/specula?label=version&sort=semver&style=flat)](https://github.com/valent0ne/specula/tags) ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white) [![License](https://img.shields.io/github/license/valent0ne/specula?style=flat)](LICENSE) ![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey?style=flat) [![Sponsor](https://img.shields.io/badge/Sponsor-valent0ne-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/valent0ne)
 
